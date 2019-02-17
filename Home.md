@@ -1,15 +1,30 @@
 # NotHack
 ![LudumDare 48 Hour Game Contest #1](https://www.pygame.org/contests/ludum1/nothack.jpg)
 
-Welcome to the nothack wiki!
+Welcome to the NotHack wiki!
 
 * [Android](https://github.com/randelreiss/nothack/wiki/_new#android)
+* [Enhancements](https://github.com/randelreiss/nothack/wiki/_new#enhancements)
 * [History](https://github.com/randelreiss/nothack/wiki/_new#history)
+* [Legality](https://github.com/randelreiss/nothack/wiki/_new#legality)
 
 ## Android
+Randel Reiss and Tim Enbon made an advanced (commercial art & sound) version of NotHack function on the Andriod.  Randel Reiss is working on getting the basic version of NotHack working on the Android which will be made available royalty-free on this project.
+
+## Enhancements
+Randel Reiss' current enhancements:
+* Fixed ai.py spawning bug.
+* Arrow keys support for player movement.
+* Return key support.
+* Player's Gold amount display.
+* Apply/Use command only lists non-Equippable items (potions).
+* Help menu.
+* Startup console identification.
+
+Currently working on a crash bug that occurs when Player dies during painted menu display.
 
 ## History
-Randel Reiss, as of 2019, maintains the current version of NotHack.
+As of 2019, Randel Reiss maintains NotHack.
 
 Roger 'Denor' Ostrander originally wrote NotHack as an entry to [LudumDare 48 Hour Contest](https://www.pygame.org/contests/index.shtml) #1.  Here's Roger's words:
 > My game's based on the inverse of the typical RPG premise; normally at some point the heroes have to go out and defeat some guardian to get something important. In my game, you are that guardian.
@@ -23,4 +38,5 @@ Roger 'Denor' Ostrander originally wrote NotHack as an entry to [LudumDare 48 Ho
 Roger's original untouched version is here: [nothack.tgz](https://www.pygame.org/contests/ludum1/nothack.tgz)
 *** There's an ai.py bug with a raise/except typeCasting that needs to be fixed for the original to run.
 
-
+## Legality
+As usual, everyone owns their own code, art, sound, etc.  It means that what ever you build on top of this shouldn't be sold commercially.  Learn from this and have fun!

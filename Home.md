@@ -20,6 +20,7 @@ Roger 'Denor' Ostrander originally wrote NotHack as an entry to [LudumDare 48 Ho
 
 > Overall, I liked my Pygame experience. There were bugs in my game, sure, but they weren't the kind of memory-trashing bugs that I'd occasionally introduce into my C++ programs. On more than one occasion, I was glad that I was tracking down mundane errors rather than dealing with the agony of getting my pointers all in a row. In the end, there's a lot of things I'd fix about the game. Selling, for example, simply picks a random number for the value of an object (so you could buy a health potion and sell it back for more). Originally, my game had a plot. But it's still a playable and fun game, so I count it as a success :) 
 
-The Roger's original untouched version is here: [nothack.tgz](https://www.pygame.org/contests/ludum1/nothack.tgz)
+Roger's original untouched version is here: [nothack.tgz](https://www.pygame.org/contests/ludum1/nothack.tgz)
+*** There's an ai.py bug with a raise/except typeCasting that needs to be fixed for the original to run.
 
 

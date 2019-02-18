@@ -9,7 +9,7 @@ Welcome to the NotHack wiki!
 * [Legality](#legality)
 
 ## Android
-Randel Reiss and Tim Enbon made an advanced (commercial art & sound) version of NotHack function on the Andriod.  Randel Reiss is working on getting the basic version of NotHack working on the Android which will be made available royalty-free on this project.
+In 2014, Randel Reiss and Tim Enbon, made an advanced (commercial art & sound) version of NotHack for the Andriod.  Randel Reiss is working on a basic Android version of NotHack for 2019.  That coming basic Android version will available royalty-free on this project.
 
 ## Enhancements
 Randel Reiss' current enhancements:
@@ -22,12 +22,12 @@ Randel Reiss' current enhancements:
 * Added h-key activated Help menu.
 * Startup console identification.
 
-Currently working on a crash bug that occurs when Player dies during painted menu display.
+Currently working on a crash bug that occurs when player Guardian dies during painted menu display.
 
 ## History
 As of 2019, Randel Reiss maintains NotHack.
 
-In 2002, Roger 'Denor' Ostrander originally wrote NotHack as an entry to [LudumDare 48 Hour Contest](https://www.pygame.org/contests/index.shtml) #1.  Here's Roger's words:
+July 13th, 2002, Roger 'Denor' Ostrander wrote the original NotHack as an entry to [LudumDare 48 Hour Contest](https://www.pygame.org/contests/index.shtml) #1.  Here's Roger's words:
 > My game's based on the inverse of the typical RPG premise; normally at some point the heroes have to go out and defeat some guardian to get something important. In my game, you are that guardian.
 
 > I'd picked up Python for work a few months back and fell in love with it. I'd known SDL for even longer, and while I'd had my eye on Pygame for a while I'd never really come up with a project I wanted to do with it. The 48 hour compeition seemed like a golden opportunity. Going was slow at first, because I had to learn pygame - my familiarity with SDL helped at times, but also slowed me down when I'd have to stop and say "Okay, SDL does something this way, is it the same in Pygame?" and then look it up.

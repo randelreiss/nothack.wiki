@@ -19,7 +19,7 @@ Randel Reiss' current enhancements:
 * Player's Gold amount display.
 * Apply/Use command only lists non-Equippable items (potions).
 * Fixed remove Potion after use bug.
-* Help menu.
+* Added h-key activated Help menu.
 * Startup console identification.
 
 Currently working on a crash bug that occurs when Player dies during painted menu display.

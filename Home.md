@@ -18,6 +18,7 @@ Randel Reiss' current enhancements:
 * Return key support.
 * Player's Gold amount display.
 * Apply/Use command only lists non-Equippable items (potions).
+* Remove Potion after use.
 * Help menu.
 * Startup console identification.
 

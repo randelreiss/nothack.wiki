@@ -3,10 +3,10 @@
 
 Welcome to the NotHack wiki!
 
-* [Android](https://github.com/randelreiss/nothack/wiki/#android)
-* [Enhancements](https://github.com/randelreiss/nothack/wiki/#enhancements)
-* [History](https://github.com/randelreiss/nothack/wiki/#history)
-* [Legality](https://github.com/randelreiss/nothack/wiki/#legality)
+* [Android](#android)
+* [Enhancements](#enhancements)
+* [History](#history)
+* [Legality](#legality)
 
 ## Android
 Randel Reiss and Tim Enbon made an advanced (commercial art & sound) version of NotHack function on the Andriod.  Randel Reiss is working on getting the basic version of NotHack working on the Android which will be made available royalty-free on this project.

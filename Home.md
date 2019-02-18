@@ -26,7 +26,7 @@ Currently working on a crash bug that occurs when Player dies during painted men
 ## History
 As of 2019, Randel Reiss maintains NotHack.
 
-Roger 'Denor' Ostrander originally wrote NotHack as an entry to [LudumDare 48 Hour Contest](https://www.pygame.org/contests/index.shtml) #1.  Here's Roger's words:
+In 2002, Roger 'Denor' Ostrander originally wrote NotHack as an entry to [LudumDare 48 Hour Contest](https://www.pygame.org/contests/index.shtml) #1.  Here's Roger's words:
 > My game's based on the inverse of the typical RPG premise; normally at some point the heroes have to go out and defeat some guardian to get something important. In my game, you are that guardian.
 
 > I'd picked up Python for work a few months back and fell in love with it. I'd known SDL for even longer, and while I'd had my eye on Pygame for a while I'd never really come up with a project I wanted to do with it. The 48 hour compeition seemed like a golden opportunity. Going was slow at first, because I had to learn pygame - my familiarity with SDL helped at times, but also slowed me down when I'd have to stop and say "Okay, SDL does something this way, is it the same in Pygame?" and then look it up.

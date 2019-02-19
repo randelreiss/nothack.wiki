@@ -59,6 +59,7 @@ Randel Reiss' prior enhancements:
 * Added h-key activated Help menu.
 * Startup console identification.
 * Added sound support and sound files.
+* Added ambient music support.
 
 ## Files
 Keyboard Events are handled in gameplay.py.  Detection of movement of player Guardian character and activating various menus, such as Help, Equip, Sell, etc.

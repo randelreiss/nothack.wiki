@@ -5,6 +5,7 @@ Welcome to the NotHack wiki!
 
 * [Android](#android)
 * [Enhancements](#enhancements)
+* [Files](#files)
 * [History](#history)
 * [Legality](#legality)
 
@@ -12,7 +13,10 @@ Welcome to the NotHack wiki!
 In 2014, Randel Reiss and Tim Enbon, made an advanced (commercial art & sound) version of NotHack for the Andriod.  Randel Reiss is working on a basic Android version of NotHack for 2019.  That coming basic Android version will available royalty-free on this project.
 
 ## Enhancements
-Randel Reiss' current enhancements:
+Randel Reiss is currently working on:
+* Crash bug that occurs when player Guardian dies during painted menu display.
+
+Randel Reiss' prior enhancements:
 * Fixed ai.py spawning bug.
 * Arrow keys support for player movement.
 * Return key support.
@@ -22,7 +26,18 @@ Randel Reiss' current enhancements:
 * Added h-key activated Help menu.
 * Startup console identification.
 
-Currently working on a crash bug that occurs when player Guardian dies during painted menu display.
+## Files
+Keyboard Events are handled in gameplay.py.  Detection of movement of player Guardian character and activating various menus, such as Help, Equip, Sell, etc.
+
+The main Character class (Which the player Guardian and invading Adventures inherit from), and loot Item class structures and their methods are in entities.py.  Character objects can move, heal, equip, and damage.  Item objects can check their value, be equipped (grant attributes to their Character instance), be uneqquiped.
+
+The menu objects are created in invenory.py with calls to the menu class and methods of menu.py.  Sell Item, Drop Item, Equip Item and Un'Equip Item menus are all assembled from dynamic lists of items in inventory.py.  One menu exception is the titlescreen.py start menu which access the menu.py class directly.  The end screen menu is in menu.py and is an called from death within tileengine.py.
+
+The invading Adventurers class (based on entities.py's Character class) are in ai.py.  What level, stats, weapons, armour, and path to the goal the Adventurer will have.
+
+The play area is maintained by tileengine.py.  You'll find the language of the .map file here, the mapping of the visual sprites to that map, scrolling & centering of the map to the player Guardian, and where dropped loot gets left on the board - both coordinates and the correct layered sprites.
+
+The main event loop is in states.py.
 
 ## History
 As of 2019, Randel Reiss maintains NotHack.

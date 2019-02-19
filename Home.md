@@ -25,6 +25,7 @@ Randel Reiss' prior enhancements:
 * Fixed remove Potion after use bug.
 * Added h-key activated Help menu.
 * Startup console identification.
+* Added sound support and sound files.
 
 ## Files
 Keyboard Events are handled in gameplay.py.  Detection of movement of player Guardian character and activating various menus, such as Help, Equip, Sell, etc.

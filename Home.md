@@ -4,6 +4,7 @@
 Welcome to the NotHack wiki!
 
 * [Android](#android)
+* [Running](#running)
 * [Enhancements](#enhancements)
 * [Files](#files)
 * [History](#history)
@@ -11,6 +12,38 @@ Welcome to the NotHack wiki!
 
 ## Android
 In 2014, Randel Reiss and Tim Enbon, made an advanced (commercial art & sound) version of NotHack for the Andriod.  Randel Reiss is working on a basic Android version of NotHack for 2019.  That coming basic Android version will available royalty-free on this project.
+
+## Running
+NotHack is developed and tested under Python 2.7 and PyGame 1.9.1.
+Your version of Python can be verified with:
+
+`> python --version`
+
+Python 2.7 can be installed with:
+
+`> sudo apt-get install python2.7`
+
+PyGame can be verified with a little Python code.  Just make a VERSION.py file containing:
+
+`import pygame`
+
+`print pygame.version.ver`
+
+and run it with:
+
+`> python ./VERSION.py`
+
+The latest version of PyGame can be installed with a:
+
+`> sudo apt-get install python-pygame`
+
+NotHack itself should be run from within the NotHack directory with:
+
+`> python ./nothack.py`
+
+* Use the arrow-keys to Start the Game or Quit.
+* Use the h-key to bring up the Help menu.
+* Use the ESC-key to quit the game.
 
 ## Enhancements
 Randel Reiss is currently working on:

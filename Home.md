@@ -60,6 +60,7 @@ Randel Reiss' prior enhancements:
 * Startup console identification.
 * Added sound support and sound files.
 * Added ambient music support.
+* Added Character XP, Gender, Race, and Class.
 
 ## Files
 Keyboard Events are handled in gameplay.py.  Detection of movement of player Guardian character and activating various menus, such as Help, Equip, Sell, etc.

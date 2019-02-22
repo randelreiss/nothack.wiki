@@ -3,6 +3,12 @@
 
 Welcome to the NotHack wiki!
 
+Roger 'Denor' Ostrander (Original NotHack author):
+> ...inverse of the typical RPG...
+
+Randel Reiss (Current NotHack developer):
+> I love that Roger's OOPS architecture allows enemy AIs to attack one another.
+
 * [Android](#android)
 * [Running](#running)
 * [Enhancements](#enhancements)
@@ -15,30 +21,24 @@ In 2014, Randel Reiss and Tim Enbon, made an advanced (commercial art & sound) v
 
 ## Running
 NotHack is developed and tested under Python 2.7 and PyGame 1.9.1.
-Your version of Python can be verified with:
-
+Your version of Python can be verified with:  
 `> python --version`
 
-Python 2.7 can be installed with:
-
+Python 2.7 can be installed with:  
 `> sudo apt-get install python2.7`
 
-PyGame can be verified with a little Python code.  Just make a VERSION.py file containing:
-
+PyGame can be verified with a little Python code.  Just make a VERSION.py file containing:  
 `import pygame`
 
 `print pygame.version.ver`
 
-and run it with:
-
+and run it with:  
 `> python ./VERSION.py`
 
-The latest version of PyGame can be installed with a:
-
+The latest version of PyGame can be installed with a:  
 `> sudo apt-get install python-pygame`
 
-NotHack itself should be run from within the NotHack directory with:
-
+NotHack itself should be run from within the NotHack directory with:  
 `> python ./nothack.py`
 
 * Use the arrow-keys to Start the Game or Quit.
@@ -47,6 +47,7 @@ NotHack itself should be run from within the NotHack directory with:
 
 ## Enhancements
 Randel Reiss is currently working on:
+* Player Guardian leveling
 * Crash bug that occurs when player Guardian dies during painted menu display.
 
 Randel Reiss' prior enhancements:

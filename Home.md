@@ -7,7 +7,7 @@ Roger 'Denor' Ostrander (Original NotHack author):
 > ...inverse of the typical RPG...
 
 Randel Reiss (Current NotHack developer):
-> I love that Roger's OOPS architecture allows enemy AIs to attack one another.
+> I love that Roger's OOPS architecture allows enemy Adventurer AIs to attack one another.
 
 * [Android](#android)
 * [Running](#running)
@@ -17,15 +17,15 @@ Randel Reiss (Current NotHack developer):
 * [Legality](#legality)
 
 ## Android
-In 2014, Randel Reiss and Tim Enbon, made an advanced (commercial art & sound) version of NotHack for the Andriod.  Randel Reiss is working on a basic Android version of NotHack for 2019.  That coming basic Android version will available royalty-free on this project.
+In 2014, Randel Reiss and Tim Enbon, made an advanced (commercial art & sound) version of NotHack for the Andriod.  Randel Reiss is working on a basic Android version of NotHack for 2019.
 
 ## Running
-NotHack is developed and tested under Python 2.7 and PyGame 1.9.1.
+NotHack is developed and tested under Python 3.10 and PyGame-CE.
 Your version of Python can be verified with:  
 `> python --version`
 
-Python 2.7 can be installed with:  
-`> sudo apt-get install python2.7`
+Python 3.10 can be installed with:  
+`> sudo apt-get install python3.10`
 
 PyGame can be verified with a little Python code.  Just make a VERSION.py file containing:  
 `import pygame`
